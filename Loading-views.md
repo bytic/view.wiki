@@ -1,3 +1,11 @@
+### Loading from base path
+``` php
+$view = new View();
+$view->setBasePath('/views_folder');
+
+$content = $view->getContents('/modules/header');
+```
+
 ### Loading from multiple paths
 ``` php
 $view = new View();
